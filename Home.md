@@ -6,4 +6,4 @@ Welcome to the hunspell-sai-chn wiki!
 
 # Other topics
 
-* [About chana](About the language)
+* [About chana](About-the-language)
